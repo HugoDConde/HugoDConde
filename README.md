@@ -17,4 +17,4 @@ I'm a software developer from A Coruña (Spain), and I try to write fiction in m
 
 Developing for Windows, macOS and Linux · **launching in 2027**.
 
-🔗 [LinkedIn]([https://linkedin.com/in/…](https://www.linkedin.com/in/hugo-dom%C3%ADnguez-conde-9006a5455/))
+🔗 [LinkedIn](https://www.linkedin.com/in/hugo-dom%C3%ADnguez-conde-9006a5455/)
