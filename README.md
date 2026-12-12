@@ -1,6 +1,6 @@
 # Hi, I'm Hugo
 
-I'm an engineering student and developer from A Coruña (Spain), and I like to write fiction in my spare time. I'm halfway through my first novel, while at it, I kept wishing for a tool that made it fluid and comfortable to go from an initial draft to a final book, so I'm building one: **Writadise**, a desktop app designed for independent authors and web novelists.
+I'm an engineering student and developer from A Coruña (Spain), and I like to write fiction in my spare time. I'm working on my first novel and, while at it, I kept wishing for a tool that made it fluid and comfortable to go from an initial draft to a final book, so I'm building one: **Writadise**, a desktop app designed for independent authors and web novelists.
 
 <p align="center">
   <img src="writadise-editor.png" alt="The Writadise editor" width="800">
